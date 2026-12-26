@@ -1,5 +1,9 @@
 # Tide Watch 🌊
 
+> **Tide Watch is retired.** Version 1.3.6 is the last one. It won't get new features, bug fixes or security updates, and the planned features below won't be built. The code stays here under the MIT license.
+>
+> If you stop using it, remove its task from `HEARTBEAT.md` and its directives from `AGENTS.md`.
+
 **Proactive session capacity monitoring for OpenClaw.**
 
 > 🚨 **SECURITY NOTICE:** v1.0.0 contains a shell injection vulnerability (CVE-2026-001). **Update to v1.0.1 immediately.** See [SECURITY-ADVISORY-CVE-2026-001.md](./SECURITY-ADVISORY-CVE-2026-001.md) for details.
